@@ -1,0 +1,3 @@
+[06/11/2025 15:56:30] - Launch process started using 3551.dll
+[06/11/2025 15:56:31] - Successfully patched game files
+[06/11/2025 15:56:35] - Fortnite was launched successfully
